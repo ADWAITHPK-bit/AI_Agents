@@ -1,0 +1,24 @@
+# Agent and model providers
+groq
+langchain-core
+langchain-google-genai
+langchain-groq
+langgraph
+langgraph-prebuilt
+python-dotenv
+
+# Gradio UI, tools, and evaluation
+beautifulsoup4
+ddgs
+gradio[oauth]
+openpyxl
+pandas
+pillow
+pymupdf
+requests
+sympy
+urllib3>=2
+xlrd
+
+# Tests
+pytest
